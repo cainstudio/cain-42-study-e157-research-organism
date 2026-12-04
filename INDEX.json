@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "e157-research-organism-2026-11-23",
+  "seal": "OMEGA-000000088",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-11-23T21:15:44Z",
+  "sealed_merkle_root": "ad34e32f77c51edab7c5e403a66ccb10eca4c1c0d036bdbad56878b0e78ddedf",
+  "root_matches": true,
+  "study_verdict": "REJECTED"
+ }
+]

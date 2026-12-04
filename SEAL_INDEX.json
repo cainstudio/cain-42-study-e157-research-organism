@@ -1,0 +1,16 @@
+{
+ "seals": {
+  "e157-research-organism-2026-11-23": {
+   "authorizes": true,
+   "bundle": "https://clawx.click/evidence/e157-research-organism-2026-11-23/",
+   "decision_id": "fd_c15a8814eabf4ecfab610fd8",
+   "ip_flagged": 0,
+   "merkle_root": "ad34e32f77c51edab7c5e403a66ccb10eca4c1c0d036bdbad56878b0e78ddedf",
+   "seal_label": "OMEGA-000000088",
+   "seal_number": 88,
+   "sealed_at": "2026-11-23T21:15:44Z",
+   "verdict": "ALLOWED",
+   "verifier": "verify_e157_offline.py: exit 0 \u00b7 52/52 checks passed"
+  }
+ }
+}
